@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\MBKM\\Semester 3\\Grafika Komputer\\UTS GRAFKOMTOL\\uts\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{01F64C7C-D98D-48CC-A9B9-3727B06FCD1B}|uts\\uts.vcxproj|D:\\MBKM\\Semester 3\\Grafika Komputer\\UTS GRAFKOMTOL\\uts\\uts\\Source.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{01F64C7C-D98D-48CC-A9B9-3727B06FCD1B}|uts\\uts.vcxproj|solutionrelative:uts\\Source.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Source.cpp",
+              "DocumentMoniker": "D:\\MBKM\\Semester 3\\Grafika Komputer\\UTS GRAFKOMTOL\\uts\\uts\\Source.cpp",
+              "RelativeDocumentMoniker": "uts\\Source.cpp",
+              "ToolTip": "D:\\MBKM\\Semester 3\\Grafika Komputer\\UTS GRAFKOMTOL\\uts\\uts\\Source.cpp",
+              "RelativeToolTip": "uts\\Source.cpp",
+              "ViewState": "AgIAAJYAAAAAAAAAAAAAACMAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-13T08:11:43.378Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
